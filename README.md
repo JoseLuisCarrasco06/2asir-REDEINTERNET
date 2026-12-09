@@ -2,7 +2,7 @@
 tema 0
 | Nº Tarea | Descripción | Enlace al Recurso |
 | :--- | :--- | :--- |
-| **Tarea 1** | Actividad 0.1 - HTTP Introduction | [Actividad1](ruta/a/tu/actividad1) |
+| **Tarea 1** | Actividad 0.1 - HTTP Introduction | [Actividad0.1](Tema0/Actividad-0.1.md) |
 | **Tarea 2** | Actividad 0.2 - UDP and TCP: Comparison of Transport Protocols | [Actividad2](ruta/a/tu/actividad2) |
 | **Tarea 3** | Actividad 0.3 - Práctica telnet/http | [Actividad3](ruta/a/tu/actividad3) |
 | **Tarea 4** | Actividad 0.4 - Usando cUrl | [Actividad4](ruta/a/tu/actividad4) |
