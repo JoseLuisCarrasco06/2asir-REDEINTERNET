@@ -14,7 +14,7 @@ tema 0
 
 | Nº Tarea | Descripción | Enlace al Recurso |
 | :--- | :--- | :--- |
-| **Tarea 1** | Tema_1_Activity#1 | [Actividad1](ruta/a/tu/actividad1) |
+| **Tarea 1** | Tema_1_Activity#1 | [Actividad1](Tema0/Tema1/Actividad1.md) |
 | **Tarea 2** | Tema_1_Activity#2 | [Actividad2](ruta/a/tu/actividad2) |
 | **Tarea 3** | Tema_1_Activity#3 | [Actividad3](ruta/a/tu/actividad3) |
 | **Tarea 4** | Tema_1_Activity#4 | [Actividad4](ruta/a/tu/actividad4) |
