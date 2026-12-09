@@ -22,3 +22,6 @@ tema 0
 | **Tarea 6** | Tema_1_Activity#6 | [Actividad6](ruta/a/tu/actividad6) |
 | **Tarea 7** | Tema_1_Activity#7 | [Actividad7](ruta/a/tu/actividad7) |
 | **Tarea 8** | Tema_1_Activity#8 | [Actividad8](ruta/a/tu/actividad8) |
+
+
+## 📌 TRABAJO TRIMESTRAL - PRACTICA TRIMESTRAL
