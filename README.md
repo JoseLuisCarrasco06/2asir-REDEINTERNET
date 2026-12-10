@@ -16,7 +16,7 @@ tema 0
 | :--- | :--- | :--- |
 | **Tarea 1** | Tema_1_Activity#1 | [Actividad1](Tema0/Tema1/Actividad1.md) |
 | **Tarea 2** | Tema_1_Activity#2 | [Actividad2](Tema0/Tema1/ejercicio2.md) |
-| **Tarea 3** | Tema_1_Activity#3 | [Actividad3](ruta/a/tu/actividad3) |
+| **Tarea 3** | Tema_1_Activity#3 | [Actividad3](Tema0/Tema1/actividad3.md) |
 | **Tarea 4** | Tema_1_Activity#4 | [Actividad4](ruta/a/tu/actividad4) |
 | **Tarea 5** | Tema_1_Activity#5 | [Actividad5](ruta/a/tu/actividad5) |
 | **Tarea 6** | Tema_1_Activity#6 | [Actividad6](ruta/a/tu/actividad6) |
