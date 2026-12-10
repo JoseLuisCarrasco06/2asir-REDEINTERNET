@@ -25,3 +25,17 @@ tema 0
 
 
 ## 📌 TRABAJO TRIMESTRAL - PRACTICA TRIMESTRAL
+
+**Autor:** Jose Luis Carrasco García
+**Módulo:** Servicios de Red e Internet (SRI)  
+**Curso académico:** 2026/2027  
+**Fecha límite de entrega:** 11 de diciembre de 2026  
+## 📋 Introducción y Objetivos
+El propósito de este proyecto es desplegar, configurar y poner en marcha una infraestructura integral de servidores web pensada para un centro educativo. El trabajo contempla levantar un servidor Apache con varios virtual hosts, publicar un sitio en WordPress, alojar aplicaciones en Python servidas a través de WSGI con control de acceso, analizar el tráfico mediante AWStats y sumar un segundo servidor web basado en Nginx preparado para PHP y phpMyAdmin.
+
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/5f58aa8f-4e93-40de-a47b-f6a01320b126" />
+
+## 🗂️ ÍNDICE POR PARTES:
+La practica se encuentra en estos apartados:
+
+
