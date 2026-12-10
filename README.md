@@ -39,7 +39,7 @@ El propósito de este proyecto es desplegar, configurar y poner en marcha una in
 La practica se encuentra en estos apartados:
 
 *   **[Parte 1: Instalación de Apache y Virtual Hosts](Parte1.md)** 
-*   **[Parte 2: Módulos PHP, MySQL y WordPress](./Partes/Parte2.md)** 
+*   **[Parte 2: Módulos PHP, MySQL y WordPress](Parte2.md)** 
 *   **[Parte 3: Aplicación Python WSGI y Autenticación](./Partes/Parte3.md)**
 *   **[Parte 4: AWStats y Segundo Servidor Nginx con phpMyAdmin](./Partes/Parte4.md)** 
 
