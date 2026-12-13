@@ -193,7 +193,7 @@ sudo chown -R $USER:$USER /var/www/JMBQ
 Abrimos un nuevo archivo de configuración dentro del directorio `sites-available` de Apache utilizando el editor `nano`:
 
 \`\`\`bash
-sudo nano /etc/apache2/sites-available/JMBQ.conf
+sudo nano /etc/apache2/sites-available/joseluis.conf
 \`\`\`
 
 
@@ -209,7 +209,7 @@ Con esta configuración le indicamos a Apache que sirva el sitio desde la ruta `
 A continuación, habilitamos el nuevo host virtual con el comando `a2ensite`:
 
 \`\`\`bash
-sudo a2ensite JMBQ
+sudo a2ensite
 \`\`\`
 
 
@@ -243,7 +243,7 @@ Crear la Página de Prueba
 El sitio web ya está activo, pero el directorio raíz (\`/var/www/JMBQ\`) está vacío. Crea un archivo \`index.html\` para verificar que el host virtual funciona correctamente:
 
 \`\`\`bash
-sudo nano /var/www/JMBQ/index.html
+sudo nano /var/www/joseluis/index.html
 \`\`\`
 
 
@@ -299,7 +299,7 @@ Ahora que dispone de una ubicación personalizada para alojar los archivos y las
 Cree un archivo nuevo llamado info.php dentro de su carpeta root web personalizada:
 
 \`\`\`bash
-nano /var/www/JMBQ/info.php
+nano /var/www/joseluis/info.php
 \`\`\`
 
 
@@ -309,7 +309,7 @@ nano /var/www/JMBQ/info.php
 Con esto se abrirá un archivo vacío. Añada el siguiente texto, que es el código PHP válido, dentro del archivo:
 
 
-/var/www/JMBQ/info.php
+/var/www/joseluis/info.php
 
 
 
@@ -434,7 +434,7 @@ exit
 Cree un nuevo archivo PHP en su directorio web root personalizado usando su editor preferido. En este caso, usaremos nano:
 
 \`\`\`bash
-nano /var/www/JMBQ/todo_list.php
+nano /var/www/joseluis/todo_list.php
 \`\`\`
 
 Si hay un problema con la conexión de la base de datos, generará una excepción. Copie este contenido en su secuencia de comandos todo_list.php:
@@ -445,6 +445,6 @@ Guarde y cierre el archivo cuando finalice la edición.
 Ahora, puede acceder a esta página en su navegador web al visitar el nombre de dominio o la dirección IP pública de su sitio web seguido de /todo_list.php:
 
 \`\`\`text
-http://JMBQ/todo_list.php
+http://joseluis/todo_list.php
 \`\`\`
 
